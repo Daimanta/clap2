@@ -1,0 +1,11 @@
+.{
+    .name = .clap2,
+    .version = "0.1.0",
+    .fingerprint = 0xc7bd3b5ad55336b9,
+    .minimum_zig_version = "0.16.0",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
